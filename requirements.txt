@@ -1,0 +1,5 @@
+# Python 3.13 ou 3.14, 64 bits; pandas 2.2.3 não possui wheel cp314.
+numpy>=2.3.5,<2.5
+pandas>=2.3.3,<3
+scipy>=1.16.3,<2
+matplotlib>=3.10.8,<4

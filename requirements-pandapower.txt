@@ -1,0 +1,2 @@
+-r requirements.txt
+pandapower==3.5.6

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this version. Authors and metadata must be confirmed before public release."
+title: "TR-01 thermal digital model: energy-aware off-circuit tap screening"
+type: software
+version: "9.0.0-rc.1"
+authors:
+  - given-names: "Pedro Henrique"
+    family-names: "Teles de Amorim Souza"
+  - given-names: "Matheus Pereira"
+    family-names: "Borges"
+  - given-names: "Roger Picanço"
+    family-names: "Carvalho da Silva"
